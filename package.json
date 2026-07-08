@@ -1,0 +1,27 @@
+{
+  "name": "resturant-page",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/Nick0099/odin-resturant#readme",
+  "bugs": {
+    "url": "https://github.com/Nick0099/odin-resturant/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nick0099/odin-resturant.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack serve"
+  },
+  "devDependencies": {
+    "html-webpack-plugin": "^5.6.7",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1",
+    "webpack-dev-server": "^6.0.0"
+  }
+}
