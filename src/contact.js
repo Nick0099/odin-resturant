@@ -4,10 +4,10 @@ const loadContact = () => {
 
     const div = document.createElement('div');
     div.innerHTML = `
-        <h1>Contact Us</h1>
-        <p>Email: momohouse@email.com</p>
-        <p>Phone: +977 9800000000</p>
-        <p>Address: Kathmandu, Nepal</p>
+        <h1 class="contact-title">Contact Us</h1>
+        <p class="contact-info">Email: momohouse@email.com</p>
+        <p class="contact-info">Phone: +977 9800000000</p>
+        <p class="contact-info">Address: Kathmandu, Nepal</p>
     `;
     content.appendChild(div);
 };

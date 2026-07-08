@@ -4,9 +4,9 @@ const loadHome = () => {
 
     const div = document.createElement('div');
     div.innerHTML = `
-        <h1>Welcome to Momo House</h1>
-        <p>The best Nepali restaurant in town.</p>
-        <p>Open daily from 10am to 10pm.</p>
+        <h1 class="home-title">Welcome to Momo House</h1>
+        <p class="home-description">The best Nepali restaurant in town.</p>
+        <p class="home-hours">Open daily from 10am to 10pm.</p>
     `;
     content.appendChild(div);
 };
