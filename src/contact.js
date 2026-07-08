@@ -4,10 +4,31 @@ const loadContact = () => {
 
     const div = document.createElement('div');
     div.innerHTML = `
-        <h1 class="contact-title">Contact Us</h1>
-        <p class="contact-info">Email: momohouse@email.com</p>
-        <p class="contact-info">Phone: +977 9800000000</p>
-        <p class="contact-info">Address: Kathmandu, Nepal</p>
+        <div class="contact-container">
+            <h1 class="contact-title">Contact Us</h1>
+            <div class="contact-card">
+                <div class="contact-info">
+                    <span class="contact-label">Email</span>
+                    momohouse@email.com
+                </div>
+                <div class="contact-info">
+                    <span class="contact-label">Phone</span>
+                    123-456-7890
+                </div>
+                <div class="contact-info">
+                    <span class="contact-label">Address</span>
+                    123 Momo Street, Kathmandu, Nepal
+                </div>
+                <div class="contact-info">
+                    <span class="contact-label">Hours</span>
+                    10:00 AM – 10:00 PM &nbsp;|&nbsp; Closed Tuesdays
+                </div>
+                <div class="contact-info">
+                    <span class="contact-label">Delivery</span>
+                    Available on UberEats & DoorDash
+                </div>
+            </div>
+        </div>
     `;
     content.appendChild(div);
 };
